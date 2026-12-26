@@ -191,6 +191,7 @@ let config = {
 				dateFormat: "ddd DD.MM. HH:mm",
 				fullDayEventDateFormat: "ddd DD.MM.",
 				timeFormat: "absolute",
+				urgency: 0,
 				getRelative: 2
 			}
 		},
