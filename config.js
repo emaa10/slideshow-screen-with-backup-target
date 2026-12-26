@@ -186,10 +186,11 @@ let config = {
 					}
 				],
 				maximumEntries: 5,
-				maxTitleLength: 34,
+				maxTitleLength: 24,
 				fetchInterval: 6 * 60 * 60 * 1000,
-				dateFormat: "dddd, DD.MM.",
-				timeFormat: "relative",
+				dateFormat: "ddd DD.MM. HH:mm",
+				fullDayEventDateFormat: "ddd DD.MM.",
+				timeFormat: "absolute",
 				getRelative: 2
 			}
 		},

@@ -78,9 +78,11 @@ class ShortTitleAndIcsTest(unittest.TestCase):
         )
         self.assertEqual(
             short_title("Eucharistiefeier mit Jahresabschluss – f. Louis Brand"),
-            "Jahresabschlussgottesdienst",
+            "Jahresabschluss",
         )
         self.assertEqual(short_title("Weggottesdienst „Ich bin getauft“"), "Weggottesdienst")
+        self.assertEqual(short_title("Eucharistiefeier, anschl. Pfarrfest"),
+                         "Pfarrfestgottesdienst")
 
     def test_build_ics_filters_past_and_escapes(self):
         events = [

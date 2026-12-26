@@ -80,19 +80,19 @@ def short_title(title):
     if t.startswith("Weggottesdienst"):
         return "Weggottesdienst"
     if "mit Jahresabschluss" in t:
-        return "Jahresabschlussgottesdienst"
+        return "Jahresabschluss"
     if t == "Anna-Naßl Gedenktag":
         return "Anna-Naßl-Gedenktag"
     if t == "Stellproben":
-        return "Stellprobe Erstkommunion"
+        return "EKO-Stellprobe"
     if t == "Erstkommunionfeiern":
         return "Erstkommunionfeier"
     if t.startswith("Pfarrheim: \"") and " - " in t:
         t = t.rsplit(" - ", 1)[1].strip()
-    if t.startswith("Eucharistiefeier,"):
-        t = t.replace("Eucharistiefeier, anschl.", "Eucharistiefeier mit")
-    if len(t) > 34:
-        cut = t[:33].rsplit(" ", 1)[0].rstrip(" ,;:-")
+    if t.startswith("Eucharistiefeier,") and "Pfarrfest" in t:
+        t = "Pfarrfestgottesdienst"
+    if len(t) > 22:
+        cut = t[:21].rsplit(" ", 1)[0].rstrip(" ,;:-")
         t = cut + "…"
     return t
 
