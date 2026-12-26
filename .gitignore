@@ -1,1 +1,6 @@
 .DS_Store
+.termine_cache/
+termine.json
+termine.ics
+__pycache__/
+.venv/

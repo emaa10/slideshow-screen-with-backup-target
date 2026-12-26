@@ -166,10 +166,10 @@ let config = {
 			classes: "large stateA" // größere Schrift
 		},
 
-		// ==== Müllkalender ====
+		// ==== Termine (Müllabfuhr + Pfarrtermine Kleinberghofen) ====
 		{
 			module: "calendar",
-			header: "Müllabfuhr",
+			header: "Termine",
 			position: "top_center",
 			classes: "custom-calendar stateA",
 			config: {
@@ -178,9 +178,15 @@ let config = {
 						symbol: "trash-can",
 						url: "YOUR_TRASH_CALENDAR_URL",
 						colored: true
+					},
+					{
+						symbol: "church",
+						url: "https://cloud.bergerhq.de/public.php/dav/files/rJgdY3yY3bZYmAY/termine.ics",
+						colored: true
 					}
 				],
-				maximumEntries: 4,
+				maximumEntries: 5,
+				maxTitleLength: 34,
 				fetchInterval: 6 * 60 * 60 * 1000,
 				dateFormat: "dddd, DD.MM.",
 				timeFormat: "relative",
