@@ -81,7 +81,10 @@ let config = {
 			transitionImages: false,
 			backgroundSize: "cover",
 			backgroundPosition: "center",
-			imagePathsRecursive: false
+			imagePathsRecursive: false,
+			showImageInfo: true,
+			imageInfo: "date, geo",
+			imageInfoLocation: "bottomLeft"
 		  }
 		},
 
