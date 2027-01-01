@@ -84,7 +84,8 @@ let config = {
 			imagePathsRecursive: false,
 			showImageInfo: true,
 			imageInfo: "date, geo",
-			imageInfoLocation: "bottomLeft"
+			imageInfoLocation: "bottomLeft",
+			showMap: false // Karte mit Aufnahmeort anzeigen (true/false)
 		  }
 		},
 
