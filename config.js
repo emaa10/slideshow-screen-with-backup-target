@@ -85,6 +85,7 @@ let config = {
 			showImageInfo: true,
 			imageInfo: "date, geo",
 			imageInfoLocation: "bottomLeft",
+			centerFaces: true, // Gesichter per OpenCV erkennen und Bild darauf zentrieren
 			showMap: false // Karte mit Aufnahmeort anzeigen (true/false)
 		  }
 		},
